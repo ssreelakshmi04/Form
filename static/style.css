@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.main-content-wrapper {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.form-container {
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.button-group button {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button {
+    background-color: #28a745;
+    color: white;
+}
+
+.submit-button:hover {
+    background-color: #218838;
+}
+
+.view-button {
+    background-color: #007bff;
+    color: white;
+}
+
+.view-button:hover {
+    background-color: #0056b3;
+}
+
+
+#message {
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.success {
+    color: green;
+    background-color: #dff0d8;
+    border: 1px solid #d6e9c6;
+}
+
+.error {
+    color: red;
+    background-color: #f2dede;
+    border: 1px solid #ebccd1;
+}
+
+#responsesContainer {
+    display: none; /* Hidden by default */
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#responsesContainer h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+#responsesTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#responsesTable th,
+#responsesTable td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: left;
+}
+
+#responsesTable th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    color: #888;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Student Registration Form</h1>
+    </header>
+    <main>
+        <div class="main-content-wrapper">
+            <form id="registrationForm" class="form-container">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="0" max="100" required>
+                </div>
+                <div>
+                    <label for="college">College:</label>
+                    <input type="text" id="college" name="college" required>
+                </div>
+                <div class="button-group">
+                    <button type="submit" id="submitBtn" class="submit-button">Submit Registration</button>
+                    <button type="button" id="viewResponsesBtn" class="view-button">View All Responses</button>
+                </div>
+            </form>
+            <div id="messageDiv" style="display:none"></div>
+            <div id="responsesContainer" style="display: none;">
+                <h2>Student Responses</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Age</th>
+                            <th>College</th>
+                        </tr>
+                    </thead>
+                    <tbody id="responsesTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Student Registration System</p>
+    </footer>
+    
+
+
+
+
+
+
+<script src="/static/script.js"></script>
+</body>
+</html>
